@@ -34,11 +34,11 @@
 
 <p align="center"> .𖥔 ݁ ˖𓂃.☘︎ ݁˖
 
-<p align="center"> my 2nd main <a href="https://github.com/kaboodIe">kaboodIe</a>
+<p align="center"> my 2nd main <a href="https://github.com/fIameknight">fIameknight</a>
 
 <p align="center"> .𖥔 ݁ ˖𓂃.☘︎ ݁˖
 
-<p align="center"> I follow people I find cool and I don't check profiles so if im following a problematic person, please tell me in my <a href="https://windly.atabook.org/">atabook</a> 
+<p align="center"> I follow people I find cool and I don't check profiles so if im following a problematic person, please tell me in my <a href="https://waxwll.atabook.org/">atabook</a> 
 
 <p align="center"> .𖥔 ݁ ˖𓂃.☘︎ ݁˖
 
